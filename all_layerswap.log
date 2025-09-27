@@ -1,0 +1,2761 @@
+qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925
+qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925 interface layers: [0, 1, 2]
+24
+Saved metadata to swapped_models/qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925/metadata.json
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-1200
+  Swapped layer 3
+  Swapped layer 4
+  Swapped layer 5
+  Swapped layer 6
+  Swapped layer 7
+  Swapped layer 8
+  Swapped layer 9
+  Swapped layer 10
+  Swapped layer 11
+  Swapped layer 12
+  Swapped layer 13
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+  Swapped layer 23
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925/semantic_hub_swap/checkpoint-1200
+  Swapped layer 20
+  Swapped layer 3
+  Swapped layer 0
+  Swapped layer 8
+  Swapped layer 7
+  Swapped layer 19
+  Swapped layer 4
+  Swapped layer 22
+  Swapped layer 2
+  Swapped layer 9
+  Swapped layer 6
+  Swapped layer 21
+  Swapped layer 12
+  Swapped layer 1
+  Swapped layer 16
+  Swapped layer 14
+  Swapped layer 11
+  Swapped layer 17
+  Swapped layer 10
+  Swapped layer 13
+  Swapped layer 23
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925/random_swap/checkpoint-1200
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-1500
+  Swapped layer 3
+  Swapped layer 4
+  Swapped layer 5
+  Swapped layer 6
+  Swapped layer 7
+  Swapped layer 8
+  Swapped layer 9
+  Swapped layer 10
+  Swapped layer 11
+  Swapped layer 12
+  Swapped layer 13
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+  Swapped layer 23
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925/semantic_hub_swap/checkpoint-1500
+  Swapped layer 20
+  Swapped layer 3
+  Swapped layer 0
+  Swapped layer 8
+  Swapped layer 7
+  Swapped layer 19
+  Swapped layer 4
+  Swapped layer 22
+  Swapped layer 2
+  Swapped layer 9
+  Swapped layer 6
+  Swapped layer 21
+  Swapped layer 12
+  Swapped layer 1
+  Swapped layer 16
+  Swapped layer 14
+  Swapped layer 11
+  Swapped layer 17
+  Swapped layer 10
+  Swapped layer 13
+  Swapped layer 23
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925/random_swap/checkpoint-1500
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-1800
+  Swapped layer 3
+  Swapped layer 4
+  Swapped layer 5
+  Swapped layer 6
+  Swapped layer 7
+  Swapped layer 8
+  Swapped layer 9
+  Swapped layer 10
+  Swapped layer 11
+  Swapped layer 12
+  Swapped layer 13
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+  Swapped layer 23
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925/semantic_hub_swap/checkpoint-1800
+  Swapped layer 20
+  Swapped layer 3
+  Swapped layer 0
+  Swapped layer 8
+  Swapped layer 7
+  Swapped layer 19
+  Swapped layer 4
+  Swapped layer 22
+  Swapped layer 2
+  Swapped layer 9
+  Swapped layer 6
+  Swapped layer 21
+  Swapped layer 12
+  Swapped layer 1
+  Swapped layer 16
+  Swapped layer 14
+  Swapped layer 11
+  Swapped layer 17
+  Swapped layer 10
+  Swapped layer 13
+  Swapped layer 23
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925/random_swap/checkpoint-1800
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-2100
+  Swapped layer 3
+  Swapped layer 4
+  Swapped layer 5
+  Swapped layer 6
+  Swapped layer 7
+  Swapped layer 8
+  Swapped layer 9
+  Swapped layer 10
+  Swapped layer 11
+  Swapped layer 12
+  Swapped layer 13
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+  Swapped layer 23
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925/semantic_hub_swap/checkpoint-2100
+  Swapped layer 20
+  Swapped layer 3
+  Swapped layer 0
+  Swapped layer 8
+  Swapped layer 7
+  Swapped layer 19
+  Swapped layer 4
+  Swapped layer 22
+  Swapped layer 2
+  Swapped layer 9
+  Swapped layer 6
+  Swapped layer 21
+  Swapped layer 12
+  Swapped layer 1
+  Swapped layer 16
+  Swapped layer 14
+  Swapped layer 11
+  Swapped layer 17
+  Swapped layer 10
+  Swapped layer 13
+  Swapped layer 23
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925/random_swap/checkpoint-2100
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-2400
+  Swapped layer 3
+  Swapped layer 4
+  Swapped layer 5
+  Swapped layer 6
+  Swapped layer 7
+  Swapped layer 8
+  Swapped layer 9
+  Swapped layer 10
+  Swapped layer 11
+  Swapped layer 12
+  Swapped layer 13
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+  Swapped layer 23
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925/semantic_hub_swap/checkpoint-2400
+  Swapped layer 20
+  Swapped layer 3
+  Swapped layer 0
+  Swapped layer 8
+  Swapped layer 7
+  Swapped layer 19
+  Swapped layer 4
+  Swapped layer 22
+  Swapped layer 2
+  Swapped layer 9
+  Swapped layer 6
+  Swapped layer 21
+  Swapped layer 12
+  Swapped layer 1
+  Swapped layer 16
+  Swapped layer 14
+  Swapped layer 11
+  Swapped layer 17
+  Swapped layer 10
+  Swapped layer 13
+  Swapped layer 23
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925/random_swap/checkpoint-2400
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-2700
+  Swapped layer 3
+  Swapped layer 4
+  Swapped layer 5
+  Swapped layer 6
+  Swapped layer 7
+  Swapped layer 8
+  Swapped layer 9
+  Swapped layer 10
+  Swapped layer 11
+  Swapped layer 12
+  Swapped layer 13
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+  Swapped layer 23
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925/semantic_hub_swap/checkpoint-2700
+  Swapped layer 20
+  Swapped layer 3
+  Swapped layer 0
+  Swapped layer 8
+  Swapped layer 7
+  Swapped layer 19
+  Swapped layer 4
+  Swapped layer 22
+  Swapped layer 2
+  Swapped layer 9
+  Swapped layer 6
+  Swapped layer 21
+  Swapped layer 12
+  Swapped layer 1
+  Swapped layer 16
+  Swapped layer 14
+  Swapped layer 11
+  Swapped layer 17
+  Swapped layer 10
+  Swapped layer 13
+  Swapped layer 23
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925/random_swap/checkpoint-2700
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-2944
+  Swapped layer 3
+  Swapped layer 4
+  Swapped layer 5
+  Swapped layer 6
+  Swapped layer 7
+  Swapped layer 8
+  Swapped layer 9
+  Swapped layer 10
+  Swapped layer 11
+  Swapped layer 12
+  Swapped layer 13
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+  Swapped layer 23
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925/semantic_hub_swap/checkpoint-2944
+  Swapped layer 20
+  Swapped layer 3
+  Swapped layer 0
+  Swapped layer 8
+  Swapped layer 7
+  Swapped layer 19
+  Swapped layer 4
+  Swapped layer 22
+  Swapped layer 2
+  Swapped layer 9
+  Swapped layer 6
+  Swapped layer 21
+  Swapped layer 12
+  Swapped layer 1
+  Swapped layer 16
+  Swapped layer 14
+  Swapped layer 11
+  Swapped layer 17
+  Swapped layer 10
+  Swapped layer 13
+  Swapped layer 23
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925/random_swap/checkpoint-2944
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-300
+  Swapped layer 3
+  Swapped layer 4
+  Swapped layer 5
+  Swapped layer 6
+  Swapped layer 7
+  Swapped layer 8
+  Swapped layer 9
+  Swapped layer 10
+  Swapped layer 11
+  Swapped layer 12
+  Swapped layer 13
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+  Swapped layer 23
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925/semantic_hub_swap/checkpoint-300
+  Swapped layer 20
+  Swapped layer 3
+  Swapped layer 0
+  Swapped layer 8
+  Swapped layer 7
+  Swapped layer 19
+  Swapped layer 4
+  Swapped layer 22
+  Swapped layer 2
+  Swapped layer 9
+  Swapped layer 6
+  Swapped layer 21
+  Swapped layer 12
+  Swapped layer 1
+  Swapped layer 16
+  Swapped layer 14
+  Swapped layer 11
+  Swapped layer 17
+  Swapped layer 10
+  Swapped layer 13
+  Swapped layer 23
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925/random_swap/checkpoint-300
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-600
+  Swapped layer 3
+  Swapped layer 4
+  Swapped layer 5
+  Swapped layer 6
+  Swapped layer 7
+  Swapped layer 8
+  Swapped layer 9
+  Swapped layer 10
+  Swapped layer 11
+  Swapped layer 12
+  Swapped layer 13
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+  Swapped layer 23
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925/semantic_hub_swap/checkpoint-600
+  Swapped layer 20
+  Swapped layer 3
+  Swapped layer 0
+  Swapped layer 8
+  Swapped layer 7
+  Swapped layer 19
+  Swapped layer 4
+  Swapped layer 22
+  Swapped layer 2
+  Swapped layer 9
+  Swapped layer 6
+  Swapped layer 21
+  Swapped layer 12
+  Swapped layer 1
+  Swapped layer 16
+  Swapped layer 14
+  Swapped layer 11
+  Swapped layer 17
+  Swapped layer 10
+  Swapped layer 13
+  Swapped layer 23
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925/random_swap/checkpoint-600
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-900
+  Swapped layer 3
+  Swapped layer 4
+  Swapped layer 5
+  Swapped layer 6
+  Swapped layer 7
+  Swapped layer 8
+  Swapped layer 9
+  Swapped layer 10
+  Swapped layer 11
+  Swapped layer 12
+  Swapped layer 13
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+  Swapped layer 23
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925/semantic_hub_swap/checkpoint-900
+  Swapped layer 20
+  Swapped layer 3
+  Swapped layer 0
+  Swapped layer 8
+  Swapped layer 7
+  Swapped layer 19
+  Swapped layer 4
+  Swapped layer 22
+  Swapped layer 2
+  Swapped layer 9
+  Swapped layer 6
+  Swapped layer 21
+  Swapped layer 12
+  Swapped layer 1
+  Swapped layer 16
+  Swapped layer 14
+  Swapped layer 11
+  Swapped layer 17
+  Swapped layer 10
+  Swapped layer 13
+  Swapped layer 23
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925/random_swap/checkpoint-900
+qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925
+qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925 interface layers: [0, 1, 2, 23]
+24
+Saved metadata to swapped_models/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/metadata.json
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-1200
+  Swapped layer 3
+  Swapped layer 4
+  Swapped layer 5
+  Swapped layer 6
+  Swapped layer 7
+  Swapped layer 8
+  Swapped layer 9
+  Swapped layer 10
+  Swapped layer 11
+  Swapped layer 12
+  Swapped layer 13
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/semantic_hub_swap/checkpoint-1200
+  Swapped layer 7
+  Swapped layer 14
+  Swapped layer 18
+  Swapped layer 8
+  Swapped layer 0
+  Swapped layer 5
+  Swapped layer 13
+  Swapped layer 10
+  Swapped layer 20
+  Swapped layer 2
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 21
+  Swapped layer 1
+  Swapped layer 16
+  Swapped layer 6
+  Swapped layer 9
+  Swapped layer 22
+  Swapped layer 15
+  Swapped layer 4
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/random_swap/checkpoint-1200
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-1500
+  Swapped layer 3
+  Swapped layer 4
+  Swapped layer 5
+  Swapped layer 6
+  Swapped layer 7
+  Swapped layer 8
+  Swapped layer 9
+  Swapped layer 10
+  Swapped layer 11
+  Swapped layer 12
+  Swapped layer 13
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/semantic_hub_swap/checkpoint-1500
+  Swapped layer 7
+  Swapped layer 14
+  Swapped layer 18
+  Swapped layer 8
+  Swapped layer 0
+  Swapped layer 5
+  Swapped layer 13
+  Swapped layer 10
+  Swapped layer 20
+  Swapped layer 2
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 21
+  Swapped layer 1
+  Swapped layer 16
+  Swapped layer 6
+  Swapped layer 9
+  Swapped layer 22
+  Swapped layer 15
+  Swapped layer 4
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/random_swap/checkpoint-1500
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-1800
+  Swapped layer 3
+  Swapped layer 4
+  Swapped layer 5
+  Swapped layer 6
+  Swapped layer 7
+  Swapped layer 8
+  Swapped layer 9
+  Swapped layer 10
+  Swapped layer 11
+  Swapped layer 12
+  Swapped layer 13
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/semantic_hub_swap/checkpoint-1800
+  Swapped layer 7
+  Swapped layer 14
+  Swapped layer 18
+  Swapped layer 8
+  Swapped layer 0
+  Swapped layer 5
+  Swapped layer 13
+  Swapped layer 10
+  Swapped layer 20
+  Swapped layer 2
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 21
+  Swapped layer 1
+  Swapped layer 16
+  Swapped layer 6
+  Swapped layer 9
+  Swapped layer 22
+  Swapped layer 15
+  Swapped layer 4
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/random_swap/checkpoint-1800
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-2100
+  Swapped layer 3
+  Swapped layer 4
+  Swapped layer 5
+  Swapped layer 6
+  Swapped layer 7
+  Swapped layer 8
+  Swapped layer 9
+  Swapped layer 10
+  Swapped layer 11
+  Swapped layer 12
+  Swapped layer 13
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/semantic_hub_swap/checkpoint-2100
+  Swapped layer 7
+  Swapped layer 14
+  Swapped layer 18
+  Swapped layer 8
+  Swapped layer 0
+  Swapped layer 5
+  Swapped layer 13
+  Swapped layer 10
+  Swapped layer 20
+  Swapped layer 2
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 21
+  Swapped layer 1
+  Swapped layer 16
+  Swapped layer 6
+  Swapped layer 9
+  Swapped layer 22
+  Swapped layer 15
+  Swapped layer 4
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/random_swap/checkpoint-2100
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-2400
+  Swapped layer 3
+  Swapped layer 4
+  Swapped layer 5
+  Swapped layer 6
+  Swapped layer 7
+  Swapped layer 8
+  Swapped layer 9
+  Swapped layer 10
+  Swapped layer 11
+  Swapped layer 12
+  Swapped layer 13
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/semantic_hub_swap/checkpoint-2400
+  Swapped layer 7
+  Swapped layer 14
+  Swapped layer 18
+  Swapped layer 8
+  Swapped layer 0
+  Swapped layer 5
+  Swapped layer 13
+  Swapped layer 10
+  Swapped layer 20
+  Swapped layer 2
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 21
+  Swapped layer 1
+  Swapped layer 16
+  Swapped layer 6
+  Swapped layer 9
+  Swapped layer 22
+  Swapped layer 15
+  Swapped layer 4
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/random_swap/checkpoint-2400
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-2700
+  Swapped layer 3
+  Swapped layer 4
+  Swapped layer 5
+  Swapped layer 6
+  Swapped layer 7
+  Swapped layer 8
+  Swapped layer 9
+  Swapped layer 10
+  Swapped layer 11
+  Swapped layer 12
+  Swapped layer 13
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/semantic_hub_swap/checkpoint-2700
+  Swapped layer 7
+  Swapped layer 14
+  Swapped layer 18
+  Swapped layer 8
+  Swapped layer 0
+  Swapped layer 5
+  Swapped layer 13
+  Swapped layer 10
+  Swapped layer 20
+  Swapped layer 2
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 21
+  Swapped layer 1
+  Swapped layer 16
+  Swapped layer 6
+  Swapped layer 9
+  Swapped layer 22
+  Swapped layer 15
+  Swapped layer 4
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/random_swap/checkpoint-2700
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-300
+  Swapped layer 3
+  Swapped layer 4
+  Swapped layer 5
+  Swapped layer 6
+  Swapped layer 7
+  Swapped layer 8
+  Swapped layer 9
+  Swapped layer 10
+  Swapped layer 11
+  Swapped layer 12
+  Swapped layer 13
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/semantic_hub_swap/checkpoint-300
+  Swapped layer 7
+  Swapped layer 14
+  Swapped layer 18
+  Swapped layer 8
+  Swapped layer 0
+  Swapped layer 5
+  Swapped layer 13
+  Swapped layer 10
+  Swapped layer 20
+  Swapped layer 2
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 21
+  Swapped layer 1
+  Swapped layer 16
+  Swapped layer 6
+  Swapped layer 9
+  Swapped layer 22
+  Swapped layer 15
+  Swapped layer 4
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/random_swap/checkpoint-300
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-3000
+  Swapped layer 3
+  Swapped layer 4
+  Swapped layer 5
+  Swapped layer 6
+  Swapped layer 7
+  Swapped layer 8
+  Swapped layer 9
+  Swapped layer 10
+  Swapped layer 11
+  Swapped layer 12
+  Swapped layer 13
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/semantic_hub_swap/checkpoint-3000
+  Swapped layer 7
+  Swapped layer 14
+  Swapped layer 18
+  Swapped layer 8
+  Swapped layer 0
+  Swapped layer 5
+  Swapped layer 13
+  Swapped layer 10
+  Swapped layer 20
+  Swapped layer 2
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 21
+  Swapped layer 1
+  Swapped layer 16
+  Swapped layer 6
+  Swapped layer 9
+  Swapped layer 22
+  Swapped layer 15
+  Swapped layer 4
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/random_swap/checkpoint-3000
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-3300
+  Swapped layer 3
+  Swapped layer 4
+  Swapped layer 5
+  Swapped layer 6
+  Swapped layer 7
+  Swapped layer 8
+  Swapped layer 9
+  Swapped layer 10
+  Swapped layer 11
+  Swapped layer 12
+  Swapped layer 13
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/semantic_hub_swap/checkpoint-3300
+  Swapped layer 7
+  Swapped layer 14
+  Swapped layer 18
+  Swapped layer 8
+  Swapped layer 0
+  Swapped layer 5
+  Swapped layer 13
+  Swapped layer 10
+  Swapped layer 20
+  Swapped layer 2
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 21
+  Swapped layer 1
+  Swapped layer 16
+  Swapped layer 6
+  Swapped layer 9
+  Swapped layer 22
+  Swapped layer 15
+  Swapped layer 4
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/random_swap/checkpoint-3300
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-3494
+  Swapped layer 3
+  Swapped layer 4
+  Swapped layer 5
+  Swapped layer 6
+  Swapped layer 7
+  Swapped layer 8
+  Swapped layer 9
+  Swapped layer 10
+  Swapped layer 11
+  Swapped layer 12
+  Swapped layer 13
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/semantic_hub_swap/checkpoint-3494
+  Swapped layer 7
+  Swapped layer 14
+  Swapped layer 18
+  Swapped layer 8
+  Swapped layer 0
+  Swapped layer 5
+  Swapped layer 13
+  Swapped layer 10
+  Swapped layer 20
+  Swapped layer 2
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 21
+  Swapped layer 1
+  Swapped layer 16
+  Swapped layer 6
+  Swapped layer 9
+  Swapped layer 22
+  Swapped layer 15
+  Swapped layer 4
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/random_swap/checkpoint-3494
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-600
+  Swapped layer 3
+  Swapped layer 4
+  Swapped layer 5
+  Swapped layer 6
+  Swapped layer 7
+  Swapped layer 8
+  Swapped layer 9
+  Swapped layer 10
+  Swapped layer 11
+  Swapped layer 12
+  Swapped layer 13
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/semantic_hub_swap/checkpoint-600
+  Swapped layer 7
+  Swapped layer 14
+  Swapped layer 18
+  Swapped layer 8
+  Swapped layer 0
+  Swapped layer 5
+  Swapped layer 13
+  Swapped layer 10
+  Swapped layer 20
+  Swapped layer 2
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 21
+  Swapped layer 1
+  Swapped layer 16
+  Swapped layer 6
+  Swapped layer 9
+  Swapped layer 22
+  Swapped layer 15
+  Swapped layer 4
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/random_swap/checkpoint-600
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-900
+  Swapped layer 3
+  Swapped layer 4
+  Swapped layer 5
+  Swapped layer 6
+  Swapped layer 7
+  Swapped layer 8
+  Swapped layer 9
+  Swapped layer 10
+  Swapped layer 11
+  Swapped layer 12
+  Swapped layer 13
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/semantic_hub_swap/checkpoint-900
+  Swapped layer 7
+  Swapped layer 14
+  Swapped layer 18
+  Swapped layer 8
+  Swapped layer 0
+  Swapped layer 5
+  Swapped layer 13
+  Swapped layer 10
+  Swapped layer 20
+  Swapped layer 2
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 21
+  Swapped layer 1
+  Swapped layer 16
+  Swapped layer 6
+  Swapped layer 9
+  Swapped layer 22
+  Swapped layer 15
+  Swapped layer 4
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/random_swap/checkpoint-900
+qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925
+qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925 interface layers: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 23]
+24
+Saved metadata to swapped_models/qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925/metadata.json
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925/checkpoint-1200
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925/semantic_hub_swap/checkpoint-1200
+  Swapped layer 8
+  Swapped layer 1
+  Swapped layer 14
+  Swapped layer 17
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 2
+  Swapped layer 9
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925/random_swap/checkpoint-1200
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925/checkpoint-1500
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925/semantic_hub_swap/checkpoint-1500
+  Swapped layer 8
+  Swapped layer 1
+  Swapped layer 14
+  Swapped layer 17
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 2
+  Swapped layer 9
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925/random_swap/checkpoint-1500
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925/checkpoint-1800
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925/semantic_hub_swap/checkpoint-1800
+  Swapped layer 8
+  Swapped layer 1
+  Swapped layer 14
+  Swapped layer 17
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 2
+  Swapped layer 9
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925/random_swap/checkpoint-1800
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925/checkpoint-2100
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925/semantic_hub_swap/checkpoint-2100
+  Swapped layer 8
+  Swapped layer 1
+  Swapped layer 14
+  Swapped layer 17
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 2
+  Swapped layer 9
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925/random_swap/checkpoint-2100
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925/checkpoint-2400
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925/semantic_hub_swap/checkpoint-2400
+  Swapped layer 8
+  Swapped layer 1
+  Swapped layer 14
+  Swapped layer 17
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 2
+  Swapped layer 9
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925/random_swap/checkpoint-2400
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925/checkpoint-2700
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925/semantic_hub_swap/checkpoint-2700
+  Swapped layer 8
+  Swapped layer 1
+  Swapped layer 14
+  Swapped layer 17
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 2
+  Swapped layer 9
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925/random_swap/checkpoint-2700
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925/checkpoint-2854
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925/semantic_hub_swap/checkpoint-2854
+  Swapped layer 8
+  Swapped layer 1
+  Swapped layer 14
+  Swapped layer 17
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 2
+  Swapped layer 9
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925/random_swap/checkpoint-2854
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925/checkpoint-300
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925/semantic_hub_swap/checkpoint-300
+  Swapped layer 8
+  Swapped layer 1
+  Swapped layer 14
+  Swapped layer 17
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 2
+  Swapped layer 9
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925/random_swap/checkpoint-300
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925/checkpoint-600
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925/semantic_hub_swap/checkpoint-600
+  Swapped layer 8
+  Swapped layer 1
+  Swapped layer 14
+  Swapped layer 17
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 2
+  Swapped layer 9
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925/random_swap/checkpoint-600
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925/checkpoint-900
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925/semantic_hub_swap/checkpoint-900
+  Swapped layer 8
+  Swapped layer 1
+  Swapped layer 14
+  Swapped layer 17
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 2
+  Swapped layer 9
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925/random_swap/checkpoint-900
+qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925
+qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925 interface layers: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 23]
+24
+Saved metadata to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/metadata.json
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/checkpoint-1200
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/semantic_hub_swap/checkpoint-1200
+  Swapped layer 20
+  Swapped layer 19
+  Swapped layer 11
+  Swapped layer 18
+  Swapped layer 6
+  Swapped layer 2
+  Swapped layer 1
+  Swapped layer 7
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/random_swap/checkpoint-1200
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/checkpoint-1500
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/semantic_hub_swap/checkpoint-1500
+  Swapped layer 20
+  Swapped layer 19
+  Swapped layer 11
+  Swapped layer 18
+  Swapped layer 6
+  Swapped layer 2
+  Swapped layer 1
+  Swapped layer 7
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/random_swap/checkpoint-1500
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/checkpoint-1800
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/semantic_hub_swap/checkpoint-1800
+  Swapped layer 20
+  Swapped layer 19
+  Swapped layer 11
+  Swapped layer 18
+  Swapped layer 6
+  Swapped layer 2
+  Swapped layer 1
+  Swapped layer 7
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/random_swap/checkpoint-1800
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/checkpoint-2100
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/semantic_hub_swap/checkpoint-2100
+  Swapped layer 20
+  Swapped layer 19
+  Swapped layer 11
+  Swapped layer 18
+  Swapped layer 6
+  Swapped layer 2
+  Swapped layer 1
+  Swapped layer 7
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/random_swap/checkpoint-2100
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/checkpoint-2400
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/semantic_hub_swap/checkpoint-2400
+  Swapped layer 20
+  Swapped layer 19
+  Swapped layer 11
+  Swapped layer 18
+  Swapped layer 6
+  Swapped layer 2
+  Swapped layer 1
+  Swapped layer 7
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/random_swap/checkpoint-2400
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/checkpoint-2700
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/semantic_hub_swap/checkpoint-2700
+  Swapped layer 20
+  Swapped layer 19
+  Swapped layer 11
+  Swapped layer 18
+  Swapped layer 6
+  Swapped layer 2
+  Swapped layer 1
+  Swapped layer 7
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/random_swap/checkpoint-2700
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/checkpoint-300
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/semantic_hub_swap/checkpoint-300
+  Swapped layer 20
+  Swapped layer 19
+  Swapped layer 11
+  Swapped layer 18
+  Swapped layer 6
+  Swapped layer 2
+  Swapped layer 1
+  Swapped layer 7
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/random_swap/checkpoint-300
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/checkpoint-3000
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/semantic_hub_swap/checkpoint-3000
+  Swapped layer 20
+  Swapped layer 19
+  Swapped layer 11
+  Swapped layer 18
+  Swapped layer 6
+  Swapped layer 2
+  Swapped layer 1
+  Swapped layer 7
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/random_swap/checkpoint-3000
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/checkpoint-3130
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/semantic_hub_swap/checkpoint-3130
+  Swapped layer 20
+  Swapped layer 19
+  Swapped layer 11
+  Swapped layer 18
+  Swapped layer 6
+  Swapped layer 2
+  Swapped layer 1
+  Swapped layer 7
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/random_swap/checkpoint-3130
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/checkpoint-600
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/semantic_hub_swap/checkpoint-600
+  Swapped layer 20
+  Swapped layer 19
+  Swapped layer 11
+  Swapped layer 18
+  Swapped layer 6
+  Swapped layer 2
+  Swapped layer 1
+  Swapped layer 7
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/random_swap/checkpoint-600
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/checkpoint-900
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/semantic_hub_swap/checkpoint-900
+  Swapped layer 20
+  Swapped layer 19
+  Swapped layer 11
+  Swapped layer 18
+  Swapped layer 6
+  Swapped layer 2
+  Swapped layer 1
+  Swapped layer 7
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925/random_swap/checkpoint-900
+qwen2.5-0.5b_english_wiki_1.5Bbasque_corpus_240925
+Missing threshold file: base_sr_results/threshold_selection_q2.5-eu.json, skipping.
+qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus
+qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus interface layers: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 23]
+24
+Saved metadata to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus/metadata.json
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus/checkpoint-1200
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus/semantic_hub_swap/checkpoint-1200
+  Swapped layer 9
+  Swapped layer 2
+  Swapped layer 7
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 8
+  Swapped layer 14
+  Swapped layer 11
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus/random_swap/checkpoint-1200
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus/checkpoint-1500
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus/semantic_hub_swap/checkpoint-1500
+  Swapped layer 9
+  Swapped layer 2
+  Swapped layer 7
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 8
+  Swapped layer 14
+  Swapped layer 11
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus/random_swap/checkpoint-1500
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus/checkpoint-1800
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus/semantic_hub_swap/checkpoint-1800
+  Swapped layer 9
+  Swapped layer 2
+  Swapped layer 7
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 8
+  Swapped layer 14
+  Swapped layer 11
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus/random_swap/checkpoint-1800
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus/checkpoint-2100
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus/semantic_hub_swap/checkpoint-2100
+  Swapped layer 9
+  Swapped layer 2
+  Swapped layer 7
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 8
+  Swapped layer 14
+  Swapped layer 11
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus/random_swap/checkpoint-2100
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus/checkpoint-2400
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus/semantic_hub_swap/checkpoint-2400
+  Swapped layer 9
+  Swapped layer 2
+  Swapped layer 7
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 8
+  Swapped layer 14
+  Swapped layer 11
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus/random_swap/checkpoint-2400
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus/checkpoint-2700
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus/semantic_hub_swap/checkpoint-2700
+  Swapped layer 9
+  Swapped layer 2
+  Swapped layer 7
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 8
+  Swapped layer 14
+  Swapped layer 11
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus/random_swap/checkpoint-2700
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus/checkpoint-2972
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus/semantic_hub_swap/checkpoint-2972
+  Swapped layer 9
+  Swapped layer 2
+  Swapped layer 7
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 8
+  Swapped layer 14
+  Swapped layer 11
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus/random_swap/checkpoint-2972
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus/checkpoint-300
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus/semantic_hub_swap/checkpoint-300
+  Swapped layer 9
+  Swapped layer 2
+  Swapped layer 7
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 8
+  Swapped layer 14
+  Swapped layer 11
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus/random_swap/checkpoint-300
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus/checkpoint-600
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus/semantic_hub_swap/checkpoint-600
+  Swapped layer 9
+  Swapped layer 2
+  Swapped layer 7
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 8
+  Swapped layer 14
+  Swapped layer 11
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus/random_swap/checkpoint-600
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus/checkpoint-900
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus/semantic_hub_swap/checkpoint-900
+  Swapped layer 9
+  Swapped layer 2
+  Swapped layer 7
+  Swapped layer 3
+  Swapped layer 12
+  Swapped layer 8
+  Swapped layer 14
+  Swapped layer 11
+Saved new model to swapped_models/qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus/random_swap/checkpoint-900
+uccix
+uccix interface layers: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:03<00:16,  3.28s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:07<00:14,  3.58s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:10<00:10,  3.64s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:14<00:07,  3.71s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:19<00:04,  4.11s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:20<00:00,  3.05s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:20<00:00,  3.40s/it]
+40
+Saved metadata to swapped_models/uccix/metadata.json
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/uccix/checkpoint-100
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [03:41<07:23, 221.59s/it]Fetching 3 files:  67%|██████▋   | 2/3 [03:47<01:34, 94.86s/it] Fetching 3 files: 100%|██████████| 3/3 [03:47<00:00, 75.92s/it]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:09<00:18,  9.33s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:18<00:09,  9.04s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:23<00:00,  7.24s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:23<00:00,  7.76s/it]
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:01<00:05,  1.01s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:02<00:04,  1.02s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:03<00:03,  1.03s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:04<00:02,  1.06s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:05<00:01,  1.14s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:05<00:00,  1.14it/s]Loading checkpoint shards: 100%|██████████| 6/6 [00:05<00:00,  1.03it/s]
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+  Swapped layer 23
+  Swapped layer 24
+  Swapped layer 25
+  Swapped layer 26
+  Swapped layer 27
+  Swapped layer 28
+  Swapped layer 29
+  Swapped layer 30
+  Swapped layer 31
+  Swapped layer 32
+  Swapped layer 33
+  Swapped layer 34
+  Swapped layer 35
+  Swapped layer 36
+  Swapped layer 37
+  Swapped layer 38
+  Swapped layer 39
+Saved new model to swapped_models/uccix/semantic_hub_swap/checkpoint-100
+  Swapped layer 10
+  Swapped layer 23
+  Swapped layer 22
+  Swapped layer 13
+  Swapped layer 17
+  Swapped layer 4
+  Swapped layer 39
+  Swapped layer 15
+  Swapped layer 33
+  Swapped layer 14
+  Swapped layer 12
+  Swapped layer 8
+  Swapped layer 20
+  Swapped layer 37
+  Swapped layer 35
+  Swapped layer 7
+  Swapped layer 21
+  Swapped layer 31
+  Swapped layer 1
+  Swapped layer 24
+  Swapped layer 38
+  Swapped layer 26
+  Swapped layer 29
+  Swapped layer 28
+  Swapped layer 2
+  Swapped layer 3
+Saved new model to swapped_models/uccix/random_swap/checkpoint-100
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/uccix/checkpoint-1000
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:03<00:06,  3.19s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:07<00:03,  3.78s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:09<00:00,  3.15s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:09<00:00,  3.26s/it]
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:03<00:15,  3.15s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:06<00:12,  3.16s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:10<00:10,  3.42s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:13<00:06,  3.48s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:16<00:03,  3.37s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:17<00:00,  2.61s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:17<00:00,  2.99s/it]
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+  Swapped layer 23
+  Swapped layer 24
+  Swapped layer 25
+  Swapped layer 26
+  Swapped layer 27
+  Swapped layer 28
+  Swapped layer 29
+  Swapped layer 30
+  Swapped layer 31
+  Swapped layer 32
+  Swapped layer 33
+  Swapped layer 34
+  Swapped layer 35
+  Swapped layer 36
+  Swapped layer 37
+  Swapped layer 38
+  Swapped layer 39
+Saved new model to swapped_models/uccix/semantic_hub_swap/checkpoint-1000
+  Swapped layer 10
+  Swapped layer 23
+  Swapped layer 22
+  Swapped layer 13
+  Swapped layer 17
+  Swapped layer 4
+  Swapped layer 39
+  Swapped layer 15
+  Swapped layer 33
+  Swapped layer 14
+  Swapped layer 12
+  Swapped layer 8
+  Swapped layer 20
+  Swapped layer 37
+  Swapped layer 35
+  Swapped layer 7
+  Swapped layer 21
+  Swapped layer 31
+  Swapped layer 1
+  Swapped layer 24
+  Swapped layer 38
+  Swapped layer 26
+  Swapped layer 29
+  Swapped layer 28
+  Swapped layer 2
+  Swapped layer 3
+Saved new model to swapped_models/uccix/random_swap/checkpoint-1000
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/uccix/checkpoint-1100
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:05,  2.97s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:05<00:02,  2.50s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  1.89s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  2.10s/it]
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:03<00:18,  3.70s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:07<00:14,  3.53s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:12<00:13,  4.43s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:16<00:08,  4.19s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:19<00:03,  3.80s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:20<00:00,  2.89s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:20<00:00,  3.45s/it]
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+  Swapped layer 23
+  Swapped layer 24
+  Swapped layer 25
+  Swapped layer 26
+  Swapped layer 27
+  Swapped layer 28
+  Swapped layer 29
+  Swapped layer 30
+  Swapped layer 31
+  Swapped layer 32
+  Swapped layer 33
+  Swapped layer 34
+  Swapped layer 35
+  Swapped layer 36
+  Swapped layer 37
+  Swapped layer 38
+  Swapped layer 39
+Saved new model to swapped_models/uccix/semantic_hub_swap/checkpoint-1100
+  Swapped layer 10
+  Swapped layer 23
+  Swapped layer 22
+  Swapped layer 13
+  Swapped layer 17
+  Swapped layer 4
+  Swapped layer 39
+  Swapped layer 15
+  Swapped layer 33
+  Swapped layer 14
+  Swapped layer 12
+  Swapped layer 8
+  Swapped layer 20
+  Swapped layer 37
+  Swapped layer 35
+  Swapped layer 7
+  Swapped layer 21
+  Swapped layer 31
+  Swapped layer 1
+  Swapped layer 24
+  Swapped layer 38
+  Swapped layer 26
+  Swapped layer 29
+  Swapped layer 28
+  Swapped layer 2
+  Swapped layer 3
+Saved new model to swapped_models/uccix/random_swap/checkpoint-1100
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/uccix/checkpoint-1200
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:01<00:03,  1.89s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:03<00:01,  1.77s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:04<00:00,  1.44s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:04<00:00,  1.54s/it]
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:03<00:15,  3.06s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:06<00:12,  3.14s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:09<00:10,  3.41s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:13<00:07,  3.52s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:17<00:03,  3.46s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:17<00:00,  2.58s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:17<00:00,  2.98s/it]
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+  Swapped layer 23
+  Swapped layer 24
+  Swapped layer 25
+  Swapped layer 26
+  Swapped layer 27
+  Swapped layer 28
+  Swapped layer 29
+  Swapped layer 30
+  Swapped layer 31
+  Swapped layer 32
+  Swapped layer 33
+  Swapped layer 34
+  Swapped layer 35
+  Swapped layer 36
+  Swapped layer 37
+  Swapped layer 38
+  Swapped layer 39
+Saved new model to swapped_models/uccix/semantic_hub_swap/checkpoint-1200
+  Swapped layer 10
+  Swapped layer 23
+  Swapped layer 22
+  Swapped layer 13
+  Swapped layer 17
+  Swapped layer 4
+  Swapped layer 39
+  Swapped layer 15
+  Swapped layer 33
+  Swapped layer 14
+  Swapped layer 12
+  Swapped layer 8
+  Swapped layer 20
+  Swapped layer 37
+  Swapped layer 35
+  Swapped layer 7
+  Swapped layer 21
+  Swapped layer 31
+  Swapped layer 1
+  Swapped layer 24
+  Swapped layer 38
+  Swapped layer 26
+  Swapped layer 29
+  Swapped layer 28
+  Swapped layer 2
+  Swapped layer 3
+Saved new model to swapped_models/uccix/random_swap/checkpoint-1200
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/uccix/checkpoint-1300
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.42s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.49s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  2.07s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  2.18s/it]
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:04<00:23,  4.76s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:09<00:18,  4.52s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:14<00:14,  4.71s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:20<00:10,  5.31s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:25<00:05,  5.22s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:26<00:00,  3.87s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:26<00:00,  4.43s/it]
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+  Swapped layer 23
+  Swapped layer 24
+  Swapped layer 25
+  Swapped layer 26
+  Swapped layer 27
+  Swapped layer 28
+  Swapped layer 29
+  Swapped layer 30
+  Swapped layer 31
+  Swapped layer 32
+  Swapped layer 33
+  Swapped layer 34
+  Swapped layer 35
+  Swapped layer 36
+  Swapped layer 37
+  Swapped layer 38
+  Swapped layer 39
+Saved new model to swapped_models/uccix/semantic_hub_swap/checkpoint-1300
+  Swapped layer 10
+  Swapped layer 23
+  Swapped layer 22
+  Swapped layer 13
+  Swapped layer 17
+  Swapped layer 4
+  Swapped layer 39
+  Swapped layer 15
+  Swapped layer 33
+  Swapped layer 14
+  Swapped layer 12
+  Swapped layer 8
+  Swapped layer 20
+  Swapped layer 37
+  Swapped layer 35
+  Swapped layer 7
+  Swapped layer 21
+  Swapped layer 31
+  Swapped layer 1
+  Swapped layer 24
+  Swapped layer 38
+  Swapped layer 26
+  Swapped layer 29
+  Swapped layer 28
+  Swapped layer 2
+  Swapped layer 3
+Saved new model to swapped_models/uccix/random_swap/checkpoint-1300
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/uccix/checkpoint-1400
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.22s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.46s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  2.19s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  2.23s/it]
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:06<00:32,  6.42s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:13<00:26,  6.69s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:19<00:19,  6.53s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:24<00:11,  5.96s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:29<00:05,  5.60s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:31<00:00,  4.23s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:31<00:00,  5.21s/it]
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+  Swapped layer 23
+  Swapped layer 24
+  Swapped layer 25
+  Swapped layer 26
+  Swapped layer 27
+  Swapped layer 28
+  Swapped layer 29
+  Swapped layer 30
+  Swapped layer 31
+  Swapped layer 32
+  Swapped layer 33
+  Swapped layer 34
+  Swapped layer 35
+  Swapped layer 36
+  Swapped layer 37
+  Swapped layer 38
+  Swapped layer 39
+Saved new model to swapped_models/uccix/semantic_hub_swap/checkpoint-1400
+  Swapped layer 10
+  Swapped layer 23
+  Swapped layer 22
+  Swapped layer 13
+  Swapped layer 17
+  Swapped layer 4
+  Swapped layer 39
+  Swapped layer 15
+  Swapped layer 33
+  Swapped layer 14
+  Swapped layer 12
+  Swapped layer 8
+  Swapped layer 20
+  Swapped layer 37
+  Swapped layer 35
+  Swapped layer 7
+  Swapped layer 21
+  Swapped layer 31
+  Swapped layer 1
+  Swapped layer 24
+  Swapped layer 38
+  Swapped layer 26
+  Swapped layer 29
+  Swapped layer 28
+  Swapped layer 2
+  Swapped layer 3
+Saved new model to swapped_models/uccix/random_swap/checkpoint-1400
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/uccix/checkpoint-1500
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.07s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.34s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  2.17s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  2.19s/it]
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:03<00:19,  3.83s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:10<00:22,  5.59s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:16<00:17,  5.90s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:23<00:11,  5.98s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:28<00:05,  5.71s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:30<00:00,  4.48s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:30<00:00,  5.06s/it]
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+  Swapped layer 23
+  Swapped layer 24
+  Swapped layer 25
+  Swapped layer 26
+  Swapped layer 27
+  Swapped layer 28
+  Swapped layer 29
+  Swapped layer 30
+  Swapped layer 31
+  Swapped layer 32
+  Swapped layer 33
+  Swapped layer 34
+  Swapped layer 35
+  Swapped layer 36
+  Swapped layer 37
+  Swapped layer 38
+  Swapped layer 39
+Saved new model to swapped_models/uccix/semantic_hub_swap/checkpoint-1500
+  Swapped layer 10
+  Swapped layer 23
+  Swapped layer 22
+  Swapped layer 13
+  Swapped layer 17
+  Swapped layer 4
+  Swapped layer 39
+  Swapped layer 15
+  Swapped layer 33
+  Swapped layer 14
+  Swapped layer 12
+  Swapped layer 8
+  Swapped layer 20
+  Swapped layer 37
+  Swapped layer 35
+  Swapped layer 7
+  Swapped layer 21
+  Swapped layer 31
+  Swapped layer 1
+  Swapped layer 24
+  Swapped layer 38
+  Swapped layer 26
+  Swapped layer 29
+  Swapped layer 28
+  Swapped layer 2
+  Swapped layer 3
+Saved new model to swapped_models/uccix/random_swap/checkpoint-1500
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/uccix/checkpoint-1600
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.48s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.37s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  2.07s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  2.16s/it]
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:05<00:26,  5.24s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:11<00:22,  5.64s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:17<00:18,  6.01s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:24<00:12,  6.24s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:29<00:05,  5.78s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:30<00:00,  4.36s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:30<00:00,  5.13s/it]
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+  Swapped layer 23
+  Swapped layer 24
+  Swapped layer 25
+  Swapped layer 26
+  Swapped layer 27
+  Swapped layer 28
+  Swapped layer 29
+  Swapped layer 30
+  Swapped layer 31
+  Swapped layer 32
+  Swapped layer 33
+  Swapped layer 34
+  Swapped layer 35
+  Swapped layer 36
+  Swapped layer 37
+  Swapped layer 38
+  Swapped layer 39
+Saved new model to swapped_models/uccix/semantic_hub_swap/checkpoint-1600
+  Swapped layer 10
+  Swapped layer 23
+  Swapped layer 22
+  Swapped layer 13
+  Swapped layer 17
+  Swapped layer 4
+  Swapped layer 39
+  Swapped layer 15
+  Swapped layer 33
+  Swapped layer 14
+  Swapped layer 12
+  Swapped layer 8
+  Swapped layer 20
+  Swapped layer 37
+  Swapped layer 35
+  Swapped layer 7
+  Swapped layer 21
+  Swapped layer 31
+  Swapped layer 1
+  Swapped layer 24
+  Swapped layer 38
+  Swapped layer 26
+  Swapped layer 29
+  Swapped layer 28
+  Swapped layer 2
+  Swapped layer 3
+Saved new model to swapped_models/uccix/random_swap/checkpoint-1600
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/uccix/checkpoint-1700
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.10s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:05<00:03,  3.14s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:07<00:00,  2.55s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:07<00:00,  2.61s/it]
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:04<00:24,  4.81s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:11<00:24,  6.16s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:19<00:20,  6.74s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:25<00:12,  6.41s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:29<00:05,  5.49s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:30<00:00,  4.12s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:30<00:00,  5.10s/it]
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+  Swapped layer 23
+  Swapped layer 24
+  Swapped layer 25
+  Swapped layer 26
+  Swapped layer 27
+  Swapped layer 28
+  Swapped layer 29
+  Swapped layer 30
+  Swapped layer 31
+  Swapped layer 32
+  Swapped layer 33
+  Swapped layer 34
+  Swapped layer 35
+  Swapped layer 36
+  Swapped layer 37
+  Swapped layer 38
+  Swapped layer 39
+Saved new model to swapped_models/uccix/semantic_hub_swap/checkpoint-1700
+  Swapped layer 10
+  Swapped layer 23
+  Swapped layer 22
+  Swapped layer 13
+  Swapped layer 17
+  Swapped layer 4
+  Swapped layer 39
+  Swapped layer 15
+  Swapped layer 33
+  Swapped layer 14
+  Swapped layer 12
+  Swapped layer 8
+  Swapped layer 20
+  Swapped layer 37
+  Swapped layer 35
+  Swapped layer 7
+  Swapped layer 21
+  Swapped layer 31
+  Swapped layer 1
+  Swapped layer 24
+  Swapped layer 38
+  Swapped layer 26
+  Swapped layer 29
+  Swapped layer 28
+  Swapped layer 2
+  Swapped layer 3
+Saved new model to swapped_models/uccix/random_swap/checkpoint-1700
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/uccix/checkpoint-1800
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.28s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:07<00:03,  3.72s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:09<00:00,  2.98s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:09<00:00,  3.04s/it]
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:05<00:25,  5.16s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:10<00:21,  5.25s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:18<00:19,  6.52s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:26<00:13,  6.98s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:32<00:06,  6.75s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:33<00:00,  4.84s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:33<00:00,  5.61s/it]
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+  Swapped layer 23
+  Swapped layer 24
+  Swapped layer 25
+  Swapped layer 26
+  Swapped layer 27
+  Swapped layer 28
+  Swapped layer 29
+  Swapped layer 30
+  Swapped layer 31
+  Swapped layer 32
+  Swapped layer 33
+  Swapped layer 34
+  Swapped layer 35
+  Swapped layer 36
+  Swapped layer 37
+  Swapped layer 38
+  Swapped layer 39
+Saved new model to swapped_models/uccix/semantic_hub_swap/checkpoint-1800
+  Swapped layer 10
+  Swapped layer 23
+  Swapped layer 22
+  Swapped layer 13
+  Swapped layer 17
+  Swapped layer 4
+  Swapped layer 39
+  Swapped layer 15
+  Swapped layer 33
+  Swapped layer 14
+  Swapped layer 12
+  Swapped layer 8
+  Swapped layer 20
+  Swapped layer 37
+  Swapped layer 35
+  Swapped layer 7
+  Swapped layer 21
+  Swapped layer 31
+  Swapped layer 1
+  Swapped layer 24
+  Swapped layer 38
+  Swapped layer 26
+  Swapped layer 29
+  Swapped layer 28
+  Swapped layer 2
+  Swapped layer 3
+Saved new model to swapped_models/uccix/random_swap/checkpoint-1800
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/uccix/checkpoint-1900
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:04<00:09,  4.91s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:08<00:03,  3.99s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:10<00:00,  3.08s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:10<00:00,  3.42s/it]
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:01<00:08,  1.62s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:03<00:05,  1.49s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:04<00:04,  1.45s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:05<00:02,  1.44s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:07<00:01,  1.41s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:08<00:00,  1.34s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:08<00:00,  1.40s/it]
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+  Swapped layer 23
+  Swapped layer 24
+  Swapped layer 25
+  Swapped layer 26
+  Swapped layer 27
+  Swapped layer 28
+  Swapped layer 29
+  Swapped layer 30
+  Swapped layer 31
+  Swapped layer 32
+  Swapped layer 33
+  Swapped layer 34
+  Swapped layer 35
+  Swapped layer 36
+  Swapped layer 37
+  Swapped layer 38
+  Swapped layer 39
+Saved new model to swapped_models/uccix/semantic_hub_swap/checkpoint-1900
+  Swapped layer 10
+  Swapped layer 23
+  Swapped layer 22
+  Swapped layer 13
+  Swapped layer 17
+  Swapped layer 4
+  Swapped layer 39
+  Swapped layer 15
+  Swapped layer 33
+  Swapped layer 14
+  Swapped layer 12
+  Swapped layer 8
+  Swapped layer 20
+  Swapped layer 37
+  Swapped layer 35
+  Swapped layer 7
+  Swapped layer 21
+  Swapped layer 31
+  Swapped layer 1
+  Swapped layer 24
+  Swapped layer 38
+  Swapped layer 26
+  Swapped layer 29
+  Swapped layer 28
+  Swapped layer 2
+  Swapped layer 3
+Saved new model to swapped_models/uccix/random_swap/checkpoint-1900
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/uccix/checkpoint-200
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:08<00:16,  8.17s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:14<00:07,  7.12s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:17<00:00,  5.06s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:17<00:00,  5.72s/it]
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:04<00:24,  4.92s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:11<00:23,  5.99s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:18<00:19,  6.56s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:26<00:14,  7.03s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:31<00:06,  6.24s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:32<00:00,  4.45s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:32<00:00,  5.41s/it]
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+  Swapped layer 23
+  Swapped layer 24
+  Swapped layer 25
+  Swapped layer 26
+  Swapped layer 27
+  Swapped layer 28
+  Swapped layer 29
+  Swapped layer 30
+  Swapped layer 31
+  Swapped layer 32
+  Swapped layer 33
+  Swapped layer 34
+  Swapped layer 35
+  Swapped layer 36
+  Swapped layer 37
+  Swapped layer 38
+  Swapped layer 39
+Saved new model to swapped_models/uccix/semantic_hub_swap/checkpoint-200
+  Swapped layer 10
+  Swapped layer 23
+  Swapped layer 22
+  Swapped layer 13
+  Swapped layer 17
+  Swapped layer 4
+  Swapped layer 39
+  Swapped layer 15
+  Swapped layer 33
+  Swapped layer 14
+  Swapped layer 12
+  Swapped layer 8
+  Swapped layer 20
+  Swapped layer 37
+  Swapped layer 35
+  Swapped layer 7
+  Swapped layer 21
+  Swapped layer 31
+  Swapped layer 1
+  Swapped layer 24
+  Swapped layer 38
+  Swapped layer 26
+  Swapped layer 29
+  Swapped layer 28
+  Swapped layer 2
+  Swapped layer 3
+Saved new model to swapped_models/uccix/random_swap/checkpoint-200
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/uccix/checkpoint-2000
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:03<00:06,  3.30s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:09<00:04,  4.90s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:12<00:00,  4.23s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:12<00:00,  4.25s/it]
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:05<00:25,  5.08s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:11<00:23,  5.84s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:19<00:20,  6.68s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:25<00:13,  6.68s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:31<00:06,  6.18s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:32<00:00,  4.60s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:32<00:00,  5.44s/it]
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+  Swapped layer 23
+  Swapped layer 24
+  Swapped layer 25
+  Swapped layer 26
+  Swapped layer 27
+  Swapped layer 28
+  Swapped layer 29
+  Swapped layer 30
+  Swapped layer 31
+  Swapped layer 32
+  Swapped layer 33
+  Swapped layer 34
+  Swapped layer 35
+  Swapped layer 36
+  Swapped layer 37
+  Swapped layer 38
+  Swapped layer 39
+Saved new model to swapped_models/uccix/semantic_hub_swap/checkpoint-2000
+  Swapped layer 10
+  Swapped layer 23
+  Swapped layer 22
+  Swapped layer 13
+  Swapped layer 17
+  Swapped layer 4
+  Swapped layer 39
+  Swapped layer 15
+  Swapped layer 33
+  Swapped layer 14
+  Swapped layer 12
+  Swapped layer 8
+  Swapped layer 20
+  Swapped layer 37
+  Swapped layer 35
+  Swapped layer 7
+  Swapped layer 21
+  Swapped layer 31
+  Swapped layer 1
+  Swapped layer 24
+  Swapped layer 38
+  Swapped layer 26
+  Swapped layer 29
+  Swapped layer 28
+  Swapped layer 2
+  Swapped layer 3
+Saved new model to swapped_models/uccix/random_swap/checkpoint-2000
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/uccix/checkpoint-2100
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:03<00:06,  3.09s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:08<00:04,  4.59s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:12<00:00,  4.00s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:12<00:00,  4.01s/it]
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:05<00:26,  5.32s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:11<00:22,  5.74s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:18<00:19,  6.51s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:24<00:12,  6.33s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:32<00:06,  6.84s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:34<00:00,  5.04s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:34<00:00,  5.68s/it]
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+  Swapped layer 23
+  Swapped layer 24
+  Swapped layer 25
+  Swapped layer 26
+  Swapped layer 27
+  Swapped layer 28
+  Swapped layer 29
+  Swapped layer 30
+  Swapped layer 31
+  Swapped layer 32
+  Swapped layer 33
+  Swapped layer 34
+  Swapped layer 35
+  Swapped layer 36
+  Swapped layer 37
+  Swapped layer 38
+  Swapped layer 39
+Saved new model to swapped_models/uccix/semantic_hub_swap/checkpoint-2100
+  Swapped layer 10
+  Swapped layer 23
+  Swapped layer 22
+  Swapped layer 13
+  Swapped layer 17
+  Swapped layer 4
+  Swapped layer 39
+  Swapped layer 15
+  Swapped layer 33
+  Swapped layer 14
+  Swapped layer 12
+  Swapped layer 8
+  Swapped layer 20
+  Swapped layer 37
+  Swapped layer 35
+  Swapped layer 7
+  Swapped layer 21
+  Swapped layer 31
+  Swapped layer 1
+  Swapped layer 24
+  Swapped layer 38
+  Swapped layer 26
+  Swapped layer 29
+  Swapped layer 28
+  Swapped layer 2
+  Swapped layer 3
+Saved new model to swapped_models/uccix/random_swap/checkpoint-2100
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/uccix/checkpoint-2200
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:05,  2.97s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:06<00:03,  3.54s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:09<00:00,  2.91s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:09<00:00,  3.02s/it]
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:03<00:16,  3.21s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:06<00:13,  3.34s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:10<00:10,  3.52s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:15<00:08,  4.19s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:19<00:04,  4.08s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:20<00:00,  3.05s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:20<00:00,  3.42s/it]
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+  Swapped layer 23
+  Swapped layer 24
+  Swapped layer 25
+  Swapped layer 26
+  Swapped layer 27
+  Swapped layer 28
+  Swapped layer 29
+  Swapped layer 30
+  Swapped layer 31
+  Swapped layer 32
+  Swapped layer 33
+  Swapped layer 34
+  Swapped layer 35
+  Swapped layer 36
+  Swapped layer 37
+  Swapped layer 38
+  Swapped layer 39
+Saved new model to swapped_models/uccix/semantic_hub_swap/checkpoint-2200
+  Swapped layer 10
+  Swapped layer 23
+  Swapped layer 22
+  Swapped layer 13
+  Swapped layer 17
+  Swapped layer 4
+  Swapped layer 39
+  Swapped layer 15
+  Swapped layer 33
+  Swapped layer 14
+  Swapped layer 12
+  Swapped layer 8
+  Swapped layer 20
+  Swapped layer 37
+  Swapped layer 35
+  Swapped layer 7
+  Swapped layer 21
+  Swapped layer 31
+  Swapped layer 1
+  Swapped layer 24
+  Swapped layer 38
+  Swapped layer 26
+  Swapped layer 29
+  Swapped layer 28
+  Swapped layer 2
+  Swapped layer 3
+Saved new model to swapped_models/uccix/random_swap/checkpoint-2200
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/uccix/checkpoint-2300
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:05,  2.97s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:05<00:02,  2.93s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:07<00:00,  2.43s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:07<00:00,  2.57s/it]
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:03<00:17,  3.56s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:06<00:13,  3.43s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:11<00:11,  3.78s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:15<00:07,  3.87s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:18<00:03,  3.76s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:19<00:00,  2.82s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:19<00:00,  3.28s/it]
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+  Swapped layer 23
+  Swapped layer 24
+  Swapped layer 25
+  Swapped layer 26
+  Swapped layer 27
+  Swapped layer 28
+  Swapped layer 29
+  Swapped layer 30
+  Swapped layer 31
+  Swapped layer 32
+  Swapped layer 33
+  Swapped layer 34
+  Swapped layer 35
+  Swapped layer 36
+  Swapped layer 37
+  Swapped layer 38
+  Swapped layer 39
+Saved new model to swapped_models/uccix/semantic_hub_swap/checkpoint-2300
+  Swapped layer 10
+  Swapped layer 23
+  Swapped layer 22
+  Swapped layer 13
+  Swapped layer 17
+  Swapped layer 4
+  Swapped layer 39
+  Swapped layer 15
+  Swapped layer 33
+  Swapped layer 14
+  Swapped layer 12
+  Swapped layer 8
+  Swapped layer 20
+  Swapped layer 37
+  Swapped layer 35
+  Swapped layer 7
+  Swapped layer 21
+  Swapped layer 31
+  Swapped layer 1
+  Swapped layer 24
+  Swapped layer 38
+  Swapped layer 26
+  Swapped layer 29
+  Swapped layer 28
+  Swapped layer 2
+  Swapped layer 3
+Saved new model to swapped_models/uccix/random_swap/checkpoint-2300
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/uccix/checkpoint-2400
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:05,  2.92s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:07<00:04,  4.19s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:10<00:00,  3.20s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:10<00:00,  3.34s/it]
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:03<00:16,  3.39s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:07<00:14,  3.54s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:11<00:11,  3.93s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:15<00:08,  4.16s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:19<00:03,  3.94s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:20<00:00,  2.91s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:20<00:00,  3.40s/it]
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+  Swapped layer 23
+  Swapped layer 24
+  Swapped layer 25
+  Swapped layer 26
+  Swapped layer 27
+  Swapped layer 28
+  Swapped layer 29
+  Swapped layer 30
+  Swapped layer 31
+  Swapped layer 32
+  Swapped layer 33
+  Swapped layer 34
+  Swapped layer 35
+  Swapped layer 36
+  Swapped layer 37
+  Swapped layer 38
+  Swapped layer 39
+Saved new model to swapped_models/uccix/semantic_hub_swap/checkpoint-2400
+  Swapped layer 10
+  Swapped layer 23
+  Swapped layer 22
+  Swapped layer 13
+  Swapped layer 17
+  Swapped layer 4
+  Swapped layer 39
+  Swapped layer 15
+  Swapped layer 33
+  Swapped layer 14
+  Swapped layer 12
+  Swapped layer 8
+  Swapped layer 20
+  Swapped layer 37
+  Swapped layer 35
+  Swapped layer 7
+  Swapped layer 21
+  Swapped layer 31
+  Swapped layer 1
+  Swapped layer 24
+  Swapped layer 38
+  Swapped layer 26
+  Swapped layer 29
+  Swapped layer 28
+  Swapped layer 2
+  Swapped layer 3
+Saved new model to swapped_models/uccix/random_swap/checkpoint-2400
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/uccix/checkpoint-2500
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.35s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:05<00:02,  2.65s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:07<00:00,  2.27s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:07<00:00,  2.34s/it]
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:04<00:22,  4.41s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:07<00:15,  3.92s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:12<00:12,  4.14s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:16<00:08,  4.11s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:19<00:03,  3.87s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:20<00:00,  2.83s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:20<00:00,  3.45s/it]
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+  Swapped layer 23
+  Swapped layer 24
+  Swapped layer 25
+  Swapped layer 26
+  Swapped layer 27
+  Swapped layer 28
+  Swapped layer 29
+  Swapped layer 30
+  Swapped layer 31
+  Swapped layer 32
+  Swapped layer 33
+  Swapped layer 34
+  Swapped layer 35
+  Swapped layer 36
+  Swapped layer 37
+  Swapped layer 38
+  Swapped layer 39
+Saved new model to swapped_models/uccix/semantic_hub_swap/checkpoint-2500
+  Swapped layer 10
+  Swapped layer 23
+  Swapped layer 22
+  Swapped layer 13
+  Swapped layer 17
+  Swapped layer 4
+  Swapped layer 39
+  Swapped layer 15
+  Swapped layer 33
+  Swapped layer 14
+  Swapped layer 12
+  Swapped layer 8
+  Swapped layer 20
+  Swapped layer 37
+  Swapped layer 35
+  Swapped layer 7
+  Swapped layer 21
+  Swapped layer 31
+  Swapped layer 1
+  Swapped layer 24
+  Swapped layer 38
+  Swapped layer 26
+  Swapped layer 29
+  Swapped layer 28
+  Swapped layer 2
+  Swapped layer 3
+Saved new model to swapped_models/uccix/random_swap/checkpoint-2500
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/uccix/checkpoint-2600
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.23s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.43s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:05<00:00,  1.86s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:05<00:00,  1.99s/it]
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:02<00:14,  2.99s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:05<00:11,  2.95s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:09<00:09,  3.25s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:13<00:06,  3.42s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:16<00:03,  3.39s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:17<00:00,  2.58s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:17<00:00,  2.92s/it]
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+  Swapped layer 23
+  Swapped layer 24
+  Swapped layer 25
+  Swapped layer 26
+  Swapped layer 27
+  Swapped layer 28
+  Swapped layer 29
+  Swapped layer 30
+  Swapped layer 31
+  Swapped layer 32
+  Swapped layer 33
+  Swapped layer 34
+  Swapped layer 35
+  Swapped layer 36
+  Swapped layer 37
+  Swapped layer 38
+  Swapped layer 39
+Saved new model to swapped_models/uccix/semantic_hub_swap/checkpoint-2600
+  Swapped layer 10
+  Swapped layer 23
+  Swapped layer 22
+  Swapped layer 13
+  Swapped layer 17
+  Swapped layer 4
+  Swapped layer 39
+  Swapped layer 15
+  Swapped layer 33
+  Swapped layer 14
+  Swapped layer 12
+  Swapped layer 8
+  Swapped layer 20
+  Swapped layer 37
+  Swapped layer 35
+  Swapped layer 7
+  Swapped layer 21
+  Swapped layer 31
+  Swapped layer 1
+  Swapped layer 24
+  Swapped layer 38
+  Swapped layer 26
+  Swapped layer 29
+  Swapped layer 28
+  Swapped layer 2
+  Swapped layer 3
+Saved new model to swapped_models/uccix/random_swap/checkpoint-2600
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/uccix/checkpoint-2700
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:03<00:06,  3.07s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:05<00:02,  2.84s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:07<00:00,  2.22s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:07<00:00,  2.41s/it]
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:04<00:20,  4.03s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:07<00:15,  3.81s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:10<00:10,  3.56s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:14<00:06,  3.44s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:17<00:03,  3.42s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:18<00:00,  2.57s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:18<00:00,  3.08s/it]
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+  Swapped layer 23
+  Swapped layer 24
+  Swapped layer 25
+  Swapped layer 26
+  Swapped layer 27
+  Swapped layer 28
+  Swapped layer 29
+  Swapped layer 30
+  Swapped layer 31
+  Swapped layer 32
+  Swapped layer 33
+  Swapped layer 34
+  Swapped layer 35
+  Swapped layer 36
+  Swapped layer 37
+  Swapped layer 38
+  Swapped layer 39
+Saved new model to swapped_models/uccix/semantic_hub_swap/checkpoint-2700
+  Swapped layer 10
+  Swapped layer 23
+  Swapped layer 22
+  Swapped layer 13
+  Swapped layer 17
+  Swapped layer 4
+  Swapped layer 39
+  Swapped layer 15
+  Swapped layer 33
+  Swapped layer 14
+  Swapped layer 12
+  Swapped layer 8
+  Swapped layer 20
+  Swapped layer 37
+  Swapped layer 35
+  Swapped layer 7
+  Swapped layer 21
+  Swapped layer 31
+  Swapped layer 1
+  Swapped layer 24
+  Swapped layer 38
+  Swapped layer 26
+  Swapped layer 29
+  Swapped layer 28
+  Swapped layer 2
+  Swapped layer 3
+Saved new model to swapped_models/uccix/random_swap/checkpoint-2700
+Processing checkpoint folder: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/uccix/checkpoint-2800
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:03<00:06,  3.21s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:06<00:03,  3.19s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:08<00:00,  2.54s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:08<00:00,  2.72s/it]
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:03<00:17,  3.46s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:06<00:13,  3.39s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:10<00:11,  3.70s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:14<00:07,  3.51s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:17<00:03,  3.36s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:18<00:00,  2.55s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:18<00:00,  3.03s/it]
+  Swapped layer 14
+  Swapped layer 15
+  Swapped layer 16
+  Swapped layer 17
+  Swapped layer 18
+  Swapped layer 19
+  Swapped layer 20
+  Swapped layer 21
+  Swapped layer 22
+  Swapped layer 23
+  Swapped layer 24
+  Swapped layer 25
+  Swapped layer 26
+  Swapped layer 27
+  Swapped layer 28
+  Swapped layer 29
+  Swapped layer 30
+  Swapped layer 31
+  Swapped layer 32
+  Swapped layer 33
+  Swapped layer 34
+  Swapped layer 35
+  Swapped layer 36
+  Swapped layer 37
+  Swapped layer 38
+  Swapped layer 39
+Saved new model to swapped_models/uccix/semantic_hub_swap/checkpoint-2800
+  Swapped layer 10
+  Swapped layer 23
+  Swapped layer 22
+  Swapped layer 13
+  Swapped layer 17
+  Swapped layer 4
+  Swapped layer 39
+  

@@ -1,0 +1,47 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Skip llama2_7b_full_basque_corpus_grad_clip_1
+Skip qwen2.5-0.5b_english_wiki_300M_en_1.5Bbasque_corpus
+Skip qwen2.5-0.5b_english_wiki_1_5B_stackexchange_corpus
+Skip qwen2.5-0.5b_english_wiki_1.5B_basque_corpus
+Skip qwen2.5-0.5b_english_wiki_irish_corpus_custom_sampler
+Skip qwen2.5-0.5b_english_wiki_1.5B_irish_corpus_240925
+Skip qwen2.5-7b_english_wiki
+Skip qwen2.5-0.5b_english_wiki
+Skip qwen2.5-0.5b_english_wiki_300M_en_1.5B_irish_corpus_240925
+Skip qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus
+Skip .cache
+Skip uccix
+Skip llama2_7b_full_basque_corpus
+Skip qwen2.5-0.5b_english_wiki_1.5Bbasque_corpus_240925
+Skip qwen2.5-0.5b_english_wiki_750M_chinese_wikipedia_corpus_2e_240925
+Skip qwen2.5-0.5b_english_wiki_300M_en_1.5Birish_corpus
+
+=== Processing model: qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925 | target_lang: cmn_Hans ===
+[PosixPath('/storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-300'), PosixPath('/storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-600'), PosixPath('/storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-900'), PosixPath('/storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-1200'), PosixPath('/storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-1500'), PosixPath('/storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-1800'), PosixPath('/storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-2100'), PosixPath('/storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-2400'), PosixPath('/storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-2700'), PosixPath('/storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-3000'), PosixPath('/storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-3300'), PosixPath('/storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-3494')]
+  Processing checkpoint: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-300
+Loading model from /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-300
+  Processing checkpoint: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-600
+Loading model from /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-600
+  Processing checkpoint: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-900
+Loading model from /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-900
+  Processing checkpoint: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-1200
+Loading model from /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-1200
+  Processing checkpoint: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-1500
+Loading model from /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-1500
+  Processing checkpoint: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-1800
+Loading model from /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-1800
+  Processing checkpoint: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-2100
+Loading model from /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-2100
+  Processing checkpoint: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-2400
+Loading model from /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-2400
+  Processing checkpoint: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-2700
+Loading model from /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-2700
+  Processing checkpoint: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-3000
+Loading model from /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-3000
+  Processing checkpoint: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-3300
+Loading model from /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-3300
+  Processing checkpoint: /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-3494
+Loading model from /storage/crtai-fast/crtai5/ttran/khanh/sla_cpt/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/checkpoint-3494
+  Average accuracy for qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925: 0.5582
+Plot saved to base_sr_results/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925_layer_accuracy_plot.png
+Summary JSON saved to base_sr_results/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925/qwen2.5-0.5b_english_wiki_150M_en_750M_chinese_wikipedia_corpus_2e_240925_summary.json
